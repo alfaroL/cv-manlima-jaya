@@ -10,4 +10,5 @@ export default defineConfig({
     },
   },
   plugins: [vue(), tailwindcss(),],
+  base: '/cv-manlima-jaya/'
 })
